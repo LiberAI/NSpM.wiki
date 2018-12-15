@@ -1,8 +1,10 @@
-Hi! If you landed on this page, you are likely interested in becoming a GSoC 2018 student for DBpedia. In the following, the warmup tasks are described in details.
+Hi! If you landed on this page, you are likely interested in becoming a GSoC 2018 or 2019 student for DBpedia. In the following, the warmup tasks are described in details.
 
 # Warmup tasks for _A Neural QA Model for DBpedia_
 
-* Read the paper _SPARQL as a Foreign Language_ [here](https://arxiv.org/abs/1708.07624).
+* Read the papers:
+  * [SPARQL as a Foreign Language (2017)](https://arxiv.org/abs/1708.07624);
+  * [Neural Machine Translation for Query Construction and Composition (2018)](https://arxiv.org/abs/1806.10478).
 * Train a Neural SPARQL Machine model on a DBpedia class of your choice.
   * In this example, we are going to select `dbo:Monument` as the class of instances to perform QA on.
   * In the template file `data/annotations_monument.csv`, you may find a collection of query templates. The columns show the following values:
