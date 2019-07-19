@@ -1,5 +1,19 @@
 We would like to draw your attention to our project, the DBPedia Query Bot. During our computer science studies, we had the task to tackle a project that has something to do with semantic web. So we decided to create a Telegram Chatbot that can query DBPedia. We not only wanted the Bot to query with SPARQL but also to query by natural language. Therefore we used the NSpM to translate natural language to SPARQL. The source code of our project can be found at [https://github.com/gluecksbaerchi/NSpM-telegram-bot](https://github.com/gluecksbaerchi/NSpM-telegram-bot).
 
+
+```
+@article{gumpel-zingler-2018,
+  author = {G\"umpel, Carolin and Zingler, Ronny and Marx, Edgard and Soru, Tommaso},
+  abstract = {The Semantic Web community has successfully deployed a significant number of RDF datasets on the Web. However, for ordinary users, to access information available on this datasets, it is still a cumbersome and time-demanding task that requires the knowledge of description frameworks and the use of formal languages. We introduce the Neural SPARQL Machine (NSpM) Telegram Chatbot, a chatbot built on top the open-source Telegram platform that facilitates the natural language querying of RDF datasets through the NSpM architecture. We show the different APIs implemented by the proposed chatbot as well as the processing steps from a natural language query to its corresponding answer. Additionally, we demonstrate how to instantiate as well as how to query other RDF datasets.},
+  booktitle = {Workshop on Linked Data Management co-located with the W3C WEBBR 2018},
+  url = {https://www.researchgate.net/publication/334561410_The_Neural_SPARQL_Machine_Telegram_Chatbot},
+  title = {The Neural SPARQL Machine Telegram Chatbot},
+  Keywords = {2018 aksw liberai nspm dbnqa chatbot group_aksw marx pcponweb soru},
+  year = 2018
+}
+```
+
+
 # Install Instructions
 
 ## Getting Started
@@ -13,7 +27,7 @@ You need a telegram account and a telegram client running on mobile or desktop.
 
 ### Installing
 
-First you will need to get a BOT-TOKEN. Therefore you need to talk to the Botfather, which is another Telegram Bot. There are many Tutorials on how to create a new Bot and get a TOKEN
+First, you will need to get a BOT-TOKEN. Therefore you need to talk to the Botfather, which is another Telegram Bot. There are many Tutorials on how to create a new Bot and get a TOKEN
 ```
 https://telegram.me/BotFather //adds @botfather to your chats
 ```
