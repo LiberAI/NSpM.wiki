@@ -1,4 +1,4 @@
-Hi! If you landed on this page, you are likely interested in becoming a GSoC 2018 or 2019 student for DBpedia. In the following, the warmup tasks are described in details.
+Hi! If you landed on this page, you are likely interested in becoming a GSoC student for DBpedia. In the following, the warmup tasks are described in details.
 
 # Warmup tasks for _A Neural QA Model for DBpedia_
 
