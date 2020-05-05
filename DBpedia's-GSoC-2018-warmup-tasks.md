@@ -1,1 +1,0 @@
-See https://github.com/AKSW/NSpM/wiki/DBpedia's-GSoC-warmup-tasks
